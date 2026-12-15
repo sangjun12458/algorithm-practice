@@ -7,6 +7,8 @@ def solution(n):
             if x % y == 0:
                 isPrime = False
                 break
+            if y * y > x:
+                break
         if isPrime:
             primes.append(x)
     answer = len(primes)
