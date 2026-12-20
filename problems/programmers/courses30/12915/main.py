@@ -1,0 +1,5 @@
+def solution(strings : list, n):
+    answer = []
+    strings.sort(key = lambda x : (x[n], x))
+    answer = strings.copy()
+    return answer
