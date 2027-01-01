@@ -7,16 +7,5 @@ def solution(nums):
             pokemons[x] += 1
         else:
             pokemons[x] = 1
-    arr = []
-    for v in pokemons.values():
-        arr.append(v)
-    arr.sort()
-    cnt = 0
-    k = len(arr)
-    t = 1
-    while cnt < N:
-        cnt += k
-        k -= arr.count(t)
-        t += 1
-    answer = cnt
+    answer = min(N, len(pokemons))
     return answer
